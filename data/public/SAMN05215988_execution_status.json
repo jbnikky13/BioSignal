@@ -1,0 +1,22 @@
+{
+  "biosample_accession": "SAMN05215988",
+  "assembly_accession": "GCA_012849755.1",
+  "status": "completed",
+  "analysis_status": "completed_not_concordance_tested",
+  "run": "GitHub Actions run 51272966702, workflow_dispatch on main at 821f0469d798ce1b6e2ec1bb714a4af54363780b",
+  "tool_versions": {
+    "amrfinderplus": "4.2.7",
+    "amrfinderplus_database": "2026-10-29.1",
+    "ncbi_datasets": "18.44.1"
+  },
+  "results": {
+    "amr_typed_rows": 3,
+    "amr_typed_elements": ["acrF", "blaEC", "mdtM"],
+    "review_flag_rows": 2,
+    "phenotype_observations_linked": 0
+  },
+  "limitations": [
+    "No AST phenotype linked to this isolate; genotype-phenotype concordance not assessed",
+    "Two virulence-scope INTERNAL_STOP rows flagged for manual review"
+  ]
+}
