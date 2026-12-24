@@ -1,0 +1,8 @@
+AMRFinderPlus executable: /home/runner/micromamba/envs/biosignal/bin/amrfinder
+4.2.7
+Running: amrfinder --database_version
+Software directory: '/home/runner/micromamba/envs/biosignal/bin/'
+Software version: 4.2.7
+Database directory: '/home/runner/micromamba/envs/biosignal/share/amrfinderplus/data/2026-10-29.1'
+Database version: 2026-10-29.1
+amrfinder took 0 seconds to complete
